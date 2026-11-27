@@ -33,216 +33,285 @@
 <body>
     <!-- Navigation -->
     <nav class="navbar" id="navbar">
-            <div class="container nav-container">
-                <a href="#hero" class="logo">Solikhin<span>.</span></a>
+        <div class="container nav-container">
+            <a href="#hero" class="logo">Solikhin<span>.</span></a>
 
-                <ul class="nav-links">
-                    <li><a href="#hero" class="active">Home</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#experience">Experience</a></li>
-                    <li><a href="#skills">Skills</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#education">Education</a></li>
-                </ul>
-
-                <div class="nav-actions">
-                    <button id="theme-toggle" aria-label="Toggle theme">
-                        <i class="ri-moon-line" id="theme-icon"></i>
-                    </button>
-                    <a href="#contact" class="btn btn-primary">Contact Me</a>
-                    <button class="mobile-menu-toggle" aria-label="Open menu">
-                        <i class="ri-menu-3-line"></i>
-                    </button>
-                </div>
-            </div>
-        </nav>
-
-        <!-- Mobile Menu -->
-        <div class="mobile-menu">
-            <button class="close-menu" aria-label="Close menu">
-                <i class="ri-close-line"></i>
-            </button>
-            <ul class="mobile-nav-links">
+            <ul class="nav-links">
                 <li><a href="#hero" class="active">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#experience">Experience</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#education">Education</a></li>
-                <li><a href="#contact">Contact</a></li>
             </ul>
+
+            <div class="nav-actions">
+                <button id="theme-toggle" aria-label="Toggle theme">
+                    <i class="ri-moon-line" id="theme-icon"></i>
+                </button>
+                <a href="#contact" class="btn btn-primary">Contact Me</a>
+                <button class="mobile-menu-toggle" aria-label="Open menu">
+                    <i class="ri-menu-3-line"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <button class="close-menu" aria-label="Close menu">
+            <i class="ri-close-line"></i>
+        </button>
+        <ul class="mobile-nav-links">
+            <li><a href="#hero" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content fade-in-up">
+                <p class="greeting">Halo, saya</p>
+                <h1 class="name">Solikhin</h1>
+                <div class="role-wrapper">
+                    <span class="role-static">I am a </span>
+                    <span class="role-typing"></span>
+                </div>
+                <p class="bio-short">
+                    Lulusan D4 Sistem Informasi Bisnis dan Pengembang Web Full-Stack yang bersemangat untuk terus
+                    berkembang
+                    dan mempelajari teknologi baru. Berpengalaman membangun aplikasi web menggunakan framework Laravel,
+                    Express.js, dan Angular, serta merancang arsitektur database dan API middleware. Saya juga memiliki
+                    pengalaman
+                    dalam menerapkan Micro Frontend Architecture (MFA) dan Module Federation untuk merancang sistem
+                    modular.
+                    Saya berkomitmen untuk terus belajar, beradaptasi, dan berkontribusi dalam tim.
+
+                </p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">Lihat Project <i class="ri-arrow-right-line"></i></a>
+                    <a href="assets/images/Solikhin.CV.pdf" download class="btn btn-outline">Download CV <i
+                            class="ri-download-line"></i></a>
+                </div>
+                <div class="hero-socials">
+                    <a href="https://github.com/solikhin0433" target="_blank" rel="noopener noreferrer"
+                        aria-label="GitHub"><i class="ri-github-fill"></i></a>
+                    <a href="https://www.linkedin.com/in/solikhinkhin/" target="_blank" rel="noopener noreferrer"
+                        aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a>
+                    <a href="mailto:solikhink76@gmail.com" aria-label="Email"><i class="ri-mail-fill"></i></a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper fade-in-left">
+                <div class="image-bg-shape"></div>
+                <img src="assets/images/profile.jpeg" alt="Solikhin" class="hero-image">
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#about">
+                <i class="ri-arrow-down-s-line"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+       <section id="about" class="about section">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <h2>About <span>Me</span></h2>
+                <p>Mengenal lebih dekat perjalanan dan pengalaman saya.</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text fade-in-up">
+                    <p>
+                        Full-Stack Web Developer dengan pengalaman membangun aplikasi web menggunakan Laravel,
+                        Express.js, dan Angular. Saya sangat antusias dengan arsitektur modern web development.
+                    </p>
+                    <p>
+                        Berpengalaman dalam merancang arsitektur database, membuat middleware API, serta
+                        implementasi
+                        Micro Frontend Architecture (MFA) dan Module Federation untuk sistem yang modular.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <h3 id="stat-projects">7+</h3>
+                            <p>Projects Completed</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 id="stat-experience">1+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience section bg-alt">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <h2>Pengalaman <span>Kerja</span></h2>
+                <p>Perjalanan karier profesional dan pengalaman magang saya.</p>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item fade-in-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">Juli 2025 - Januari 2026</div>
+                        <h3>Full Stack Developer Intern</h3>
+                        <h4>PT. Amerta Indah Otsuka - Pasuruan</h4>
+                        <ul class="timeline-list">
+                            <li>Menerapkan Microfrontend Architecture (MFA) untuk mengintegrasikan berbagai aplikasi mandiri ke dalam satu ekosistem platform terpusat.</li>
+                            <li>Mengembangkan dan mengintegrasikan API menggunakan Node.js dan Express.js, membangun fitur baru, serta melakukan debugging secara proaktif untuk memastikan stabilitas dan performa aplikasi.</li>
+                            <li>Mendesain ulang antarmuka pengguna (frontend) untuk menciptakan pengalaman visual yang lebih modern, responsif, dan ramah pengguna.</li>
+                            <li>Memperoleh pengalaman langsung dalam menyiapkan CI/CD untuk menyederhanakan proses deployment perangkat lunak secara otomatis.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item fade-in-up delay-1">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">Februari 2025 - Juni 2025</div>
+                        <h3>Backend Developer Intern</h3>
+                        <h4>UPA TIK Politeknik Negeri Malang</h4>
+                        <ul class="timeline-list">
+                            <li>Merancang dan mengembangkan endpoint REST API sebagai pertukaran data antara frontend dan Backend, lengkap dengan autentikasi dan validasi data.</li>
+                            <li>Membangun semua fitur admin yang digunakan sistem untuk mendukung pengelolaan data dan konten secara dinamis dan efisien.</li>
+                            <li>Merancang struktur database sebagai fondasi backend aplikasi guna mendukung kebutuhan sistem secara menyeluruh.</li>
+                            <li>Berkolaborasi dengan tim frontend menggunakan Git/GitHub dengan alur branching, code review, serta pengujian Black Box dan UAT.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <h2>Tech <span>Stack</span></h2>
+                <p>Teknologi dan tools yang saya gunakan sehari-hari untuk membangun produk.</p>
+            </div>
         </div>
 
-        <!-- Hero Section -->
-        <section id="hero" class="hero">
-            <div class="container hero-container">
-                <div class="hero-content fade-in-up">
-                    <p class="greeting">Halo, saya</p>
-                    <h1 class="name">Solikhin</h1>
-                    <div class="role-wrapper">
-                        <span class="role-static">I am a </span>
-                        <span class="role-typing"></span>
-                    </div>
-                    <p class="bio-short">
-                        Lulusan D4 Sistem Informasi Bisnis dan Pengembang Web Full-Stack yang bersemangat untuk terus berkembang
-dan mempelajari teknologi baru. Berpengalaman membangun aplikasi web menggunakan framework Laravel,
-Express.js, dan Angular, serta merancang arsitektur database dan API middleware. Saya juga memiliki pengalaman
-dalam menerapkan Micro Frontend Architecture (MFA) dan Module Federation untuk merancang sistem modular.
-Saya berkomitmen untuk terus belajar, beradaptasi, dan berkontribusi dalam tim.
-
-                    </p>
-                    <div class="hero-cta">
-                        <a href="#projects" class="btn btn-primary">Lihat Project <i
-                                class="ri-arrow-right-line"></i></a>
-                        <a href="assets/images/Solikhin.CV.pdf" download class="btn btn-outline">Download CV <i
-                                class="ri-download-line"></i></a>
-                    </div>
-                    <div class="hero-socials">
-                        <a href="https://github.com/solikhin0433" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i
-                                class="ri-github-fill"></i></a>
-                        <a href="https://www.linkedin.com/in/solikhinkhin/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i
-                                class="ri-linkedin-fill"></i></a>
-                        <a href="mailto:solikhink76@gmail.com" aria-label="Email"><i class="ri-mail-fill"></i></a>
-                    </div>
-                </div>
-                <div class="hero-image-wrapper fade-in-left">
-                    <div class="image-bg-shape"></div>
-                    <img src="assets/images/profile.jpeg" alt="Solikhin" class="hero-image">
-                </div>
-            </div>
-            <div class="scroll-indicator">
-                <a href="#about">
-                    <i class="ri-arrow-down-s-line"></i>
-                </a>
-            </div>
-        </section>
-
-        <!-- About Section -->
-        <section id="about" class="about section">
-            <div class="container">
-                <div class="section-header fade-in-up">
-                    <h2>About <span>Me</span></h2>
-                    <p>Mengenal lebih dekat perjalanan dan pengalaman saya.</p>
-                </div>
-                <div class="about-content">
-                    <div class="about-text fade-in-up">
-                        <p>
-                            Full-Stack Web Developer dengan pengalaman membangun aplikasi web menggunakan Laravel,
-                            Express.js, dan Angular. Saya sangat antusias dengan arsitektur modern web development.
-                        </p>
-                        <p>
-                            Berpengalaman dalam merancang arsitektur database, membuat middleware API, serta
-                            implementasi
-                            Micro Frontend Architecture (MFA) dan Module Federation untuk sistem yang modular.
-                        </p>
-                        <div class="about-stats">
-                            <div class="stat-item">
-                                <h3 id="stat-projects">7+</h3>
-                                <p>Projects Completed</p>
-                            </div>
-                            <div class="stat-item">
-                                <h3 id="stat-experience">1+</h3>
-                                <p>Years Experience</p>
-                            </div>
+        <div class="skills-marquee fade-in-up">
+            <!-- Row 1: Scroll Left -->
+            <div class="marquee-row" data-direction="left">
+                <div class="marquee-track">
+                    <div class="marquee-group">
+                        <div class="skill-pill">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#E34F26" d="M3 2l1.6 18.2L12 22l7.4-1.8L21 2H3zm14.3 5.9H8.8l.2 2.3h8.1l-.6 6.9-4.5 1.3-4.5-1.3-.3-3.4h2.2l.2 1.7 2.4.7 2.4-.7.3-2.9H7.1L6.5 5.6h11l-.2 2.3z"/></svg>
+                            <span>HTML/CSS</span>
+                        </div>
+                        <div class="skill-pill">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="3" fill="#F7DF1E"/><path fill="#111827" d="M13.2 17.5c.4.7.9 1.2 1.8 1.2.8 0 1.3-.4 1.3-.9 0-.6-.5-.9-1.4-1.3l-.5-.2c-1.4-.6-2.3-1.3-2.3-2.9 0-1.4 1.1-2.5 2.8-2.5 1.2 0 2.1.4 2.7 1.5l-1.5.9c-.3-.6-.7-.8-1.2-.8-.6 0-.9.3-.9.8 0 .5.3.8 1.2 1.2l.5.2c1.6.7 2.5 1.4 2.5 3 0 1.7-1.3 2.7-3.2 2.7-1.8 0-2.9-.8-3.5-2l1.7-1zM7 17.7c.3.6.6 1 1.3 1 .7 0 1.1-.3 1.1-1.3V11h2v6.5c0 2-1.2 2.9-2.9 2.9-1.6 0-2.5-.8-3-1.8L7 17.7z"/></svg>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="skill-pill">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="3" fill="#3178C6"/><path fill="#FFF" d="M11.6 12.6H9.4V19H7.6v-6.4H5.4V11h6.2v1.6zm6.7 3.7c0 1.7-1.2 2.8-3.1 2.8-1 0-2-.2-2.7-.6v-1.7c.7.4 1.6.7 2.4.7.9 0 1.4-.4 1.4-1 0-.6-.4-.9-1.5-1.3-1.5-.6-2.4-1.3-2.4-2.7 0-1.5 1.2-2.6 3-2.6.9 0 1.8.2 2.5.5l-.6 1.5c-.6-.3-1.2-.4-1.8-.4-.8 0-1.3.3-1.3.9 0 .6.4.8 1.5 1.3 1.6.6 2.6 1.3 2.6 2.6z"/></svg>
+                            <span>TypeScript</span>
+                        </div>
+                        <div class="skill-pill">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#DD0031" d="M12 2L3 5.2l1.4 11.7L12 22l7.6-5.1L21 5.2 12 2z"/><path fill="#C3002F" d="M12 2v20l7.6-5.1L21 5.2 12 2z"/><path fill="#FFF" d="M12 4.3L6.6 16.5h2l1.1-2.7h4.6l1.1 2.7h2L12 4.3zm1.6 7.8h-3.2L12 8.2l1.6 3.9z"/></svg>
+                            <span>Angular</span>
+                        </div>
+                        <div class="skill-pill">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#18181B" stroke="#3F3F46" stroke-width="1"/><path fill="#FFF" d="M8.5 16.2V7.8h1.4l5.6 7.2V7.8h1.3v8.4h-1.4L9.8 9v7.2H8.5z"/></svg>
+                            <span>Next.js</span>
+                        </div>
+                        <div class="skill-pill">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#06B6D4" d="M12 6c-2.7 0-4.3 1.3-5 4 1-1.3 2.2-1.8 3.5-1.5.8.2 1.3.7 1.9 1.3 1 1 2.1 2.2 4.6 2.2 2.7 0 4.3-1.3 5-4-1 1.3-2.2 1.8-3.5 1.5-.8-.2-1.3-.7-1.9-1.3C15.6 7.2 14.5 6 12 6zM7 12c-2.7 0-4.3 1.3-5 4 1-1.3 2.2-1.8 3.5-1.5.8.2 1.3.7 1.9 1.3 1 1 2.1 2.2 4.6 2.2 2.7 0 4.3-1.3 5-4-1 1.3-2.2 1.8-3.5 1.5-.8-.2-1.3-.7-1.9-1.3C10.6 13.2 9.5 12 7 12z"/></svg>
+                            <span>Tailwind CSS</span>
+                        </div>
+                        <div class="skill-pill">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="4" fill="#7952B3"/><path fill="#FFF" d="M9 7.8h3.4c1.6 0 2.6.8 2.6 2 0 .9-.6 1.6-1.4 1.8v.1c1.1.2 1.8 1 1.8 2.1 0 1.4-1.1 2.3-2.9 2.3H9V7.8zm1.7 3.4h1.4c.8 0 1.3-.4 1.3-1s-.5-1-1.3-1h-1.4v2zm0 3.6h1.6c.9 0 1.4-.4 1.4-1.1s-.5-1.1-1.5-1.1h-1.5v2.2z"/></svg>
+                            <span>Bootstrap</span>
+                        </div>
+                        <div class="skill-pill">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#54C5F8" d="M14.3 2L4 12.3l3.1 3.1L20.5 2h-6.2z"/><path fill="#54C5F8" d="M14.3 11.4l-5.6 5.6 3.1 3.1 8.7-8.7h-6.2z"/><path fill="#01579B" d="M11.8 20.1l2.5 2.5h6.2l-5.6-5.6-3.1 3.1z"/></svg>
+                            <span>Flutter</span>
+                        </div>
+                        <div class="skill-pill">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="2.5" fill="#8B5CF6"/><circle cx="18" cy="6" r="2.5" fill="#38BDF8"/><circle cx="18" cy="18" r="2.5" fill="#38BDF8"/><path stroke="#94A3B8" stroke-width="1.6" d="M8.3 11l7.4-4M8.3 13l7.4 4"/></svg>
+                            <span>Module Federation</span>
                         </div>
                     </div>
                 </div>
             </div>
-        </section>
 
-        <!-- Experience Section -->
-        <section id="experience" class="experience section bg-alt">
-            <div class="container">
-                <div class="section-header fade-in-up">
-                    <h2>Pengalaman <span>Kerja</span></h2>
-                    <p>Perjalanan karier profesional dan pengalaman magang saya.</p>
-                </div>
-
-                <div class="timeline">
-                    <div class="timeline-item fade-in-up">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content">
-                            <div class="timeline-date">Juli 2025 - Januari 2026</div>
-                            <h3>Full Stack Developer Intern</h3>
-                            <h4>PT. Amerta Indah Otsuka - Pasuruan</h4>
-                            <p>Mengimplementasikan Microfrontend Architecture (MFA) untuk integrasi platform
-                                tersentralisasi, mengembangkan API, meredesain antarmuka pengguna (UI/UX) agar lebih
-                                modern,
-                                dan setup CI/CD untuk otomatisasi deployment perangkat lunak.</p>
+            <!-- Row 2: Scroll Right -->
+            <div class="marquee-row" data-direction="right">
+                <div class="marquee-track">
+                    <div class="marquee-group">
+                        <div class="skill-pill">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="12" rx="10" ry="6.5" fill="#777BB4"/><path fill="#FFF" d="M7.5 14.3l.7-3.6h1.6c.9 0 1.4.4 1.2 1.2-.2.9-.8 1.3-1.7 1.3h-.8l-.2 1.1H7.5zm1.2-1.9h.6c.5 0 .8-.2.9-.6.1-.4-.1-.5-.6-.5H9l-.3 1.1zm2.8 1.9l1-5h.9l-.3 1.4h.8c.8 0 1.2.4 1 1.2l-.4 2.4h-.9l.4-2.1c.1-.4 0-.6-.4-.6h-.7l-.5 2.7h-.9zm3.9 0l.7-3.6h1.6c.9 0 1.4.4 1.2 1.2-.2.9-.8 1.3-1.7 1.3h-.8l-.2 1.1h-.8zm1.2-1.9h.6c.5 0 .8-.2.9-.6.1-.4-.1-.5-.6-.5h-.6l-.3 1.1z"/></svg>
+                            <span>PHP</span>
                         </div>
-                    </div>
-
-                    <div class="timeline-item fade-in-up delay-1">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content">
-                            <div class="timeline-date">Februari 2025 - Juni 2025</div>
-                            <h3>Backend Developer Intern</h3>
-                            <h4>UPA TIK Politeknik Negeri Malang</h4>
-                            <p>Merancang arsitektur database, mengembangkan API sebagai middleware untuk memastikan
-                                komunikasi data antar sistem yang aman, serta membangun fitur CRUD komprehensif pada
-                                Website Admin PPID, Untuk Mengelola Konten Web PPID Polinema Secara Dinamis.</p>
+                        <div class="skill-pill">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="#FF2D20" stroke-width="1.6" stroke-linejoin="round" d="M4 6.5l4-2 4 2v7l4-2 4 2v4l-8 4-8-4v-11zm4 5l4-2m4 2l4-2m-8 4v6"/></svg>
+                            <span>Laravel</span>
                         </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Skills Section -->
-        <section id="skills" class="skills section">
-            <div class="container">
-                <div class="section-header fade-in-up">
-                    <h2>My <span>Skills</span></h2>
-                    <p>Teknologi dan tools yang saya gunakan untuk mewujudkan ide menjadi nyata.</p>
-                </div>
-
-                <div class="skills-container">
-                    <div class="skill-category fade-in-up">
-                        <h3>Frontend & UI</h3>
-                        <div class="skill-badges">
-                            <span class="badge"><i class="ri-javascript-fill"></i> JavaScript</span>
-                            <span class="badge"><i class="ri-code-box-line"></i> TypeScript</span>
-                            <span class="badge"><i class="ri-angularjs-fill"></i> Angular</span>
-                            <span class="badge"><i class="ri-bootstrap-fill"></i> Bootstrap</span>
-                            <span class="badge"><i class="ri-html5-fill"></i> HTML5 & CSS3</span>
+                        <div class="skill-pill">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#27272A" stroke="#52525B" stroke-width="1"/><text x="12" y="15.2" text-anchor="middle" fill="#FAFAFA" font-size="9.5" font-family="sans-serif" font-weight="700">ex</text></svg>
+                            <span>Express.js</span>
                         </div>
-                    </div>
-
-                    <div class="skill-category fade-in-up delay-1">
-                        <h3>Backend & Database</h3>
-                        <div class="skill-badges">
-                            <span class="badge"><i class="ri-code-line"></i> PHP</span>
-                            <span class="badge"><i class="ri-fire-fill"></i> Laravel</span>
-                            <span class="badge"><i class="ri-node-tree"></i> Express.js</span>
-                            <span class="badge"><i class="ri-database-2-line"></i> MySQL</span>
+                        <div class="skill-pill">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#5FA04E" d="M12 2l8.5 4.9v9.8L12 21.6l-8.5-4.9V6.9L12 2z"/><path fill="#FFF" d="M12 7.5l4.2 2.4v4.8L12 17.1l-4.2-2.4V9.9L12 7.5z" opacity=".25"/></svg>
+                            <span>Node.js</span>
                         </div>
-                    </div>
-
-                    <div class="skill-category fade-in-up delay-2">
-                        <h3>Tools</h3>
-                        <div class="skill-badges">
-                            <span class="badge"><i class="ri-git-branch-line"></i>Git</span>
-                            <span class="badge"><i class="ri-github-fill"></i> GitHub</span>
-                            <span class="badge"><i class="ri-loop-left-line"></i> CI/CD</span>
-                            <span class="badge"><i class="ri-cpu-line"></i> Module Federation</span>
-                            <span class="badge"><i class="ri-node-tree"></i> Node.js</span>
+                        <div class="skill-pill">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6.5" rx="7" ry="2.8" fill="#00758F"/><path fill="#00758F" d="M5 8.5v3.8c0 1.5 3.1 2.7 7 2.7s7-1.2 7-2.7V8.5c-1.5 1.1-4.1 1.7-7 1.7s-5.5-.6-7-1.7zm0 5.5v3.5c0 1.5 3.1 2.7 7 2.7s7-1.2 7-2.7V14c-1.5 1.1-4.1 1.7-7 1.7s-5.5-.6-7-1.7z"/></svg>
+                            <span>MySQL</span>
+                        </div>
+                        <div class="skill-pill">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#336791" d="M12 3c-4.4 0-7.5 2.7-7.5 6.8 0 3.5 2 6.6 5.2 7.6.3 1.4.9 3.6 2.3 3.6 1 0 1.4-1.3 1.6-2.5 3-.6 5.9-3.6 5.9-8.7C19.5 5.7 16.4 3 12 3z"/><circle cx="9.8" cy="9.2" r="1.1" fill="#FFF"/><circle cx="14.2" cy="9.2" r="1.1" fill="#FFF"/></svg>
+                            <span>PostgreSQL</span>
+                        </div>
+                        <div class="skill-pill">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#3ECF8E" d="M13.3 21.1c-.5.7-1.6.3-1.6-.6V13h7.1c1 0 1.5 1.1.9 1.9l-6.4 6.2z"/><path fill="#24B47E" d="M10.7 2.9c.5-.7 1.6-.3 1.6.6V11H5.2c-1 0-1.5-1.1-.9-1.9l6.4-6.2z"/></svg>
+                            <span>Supabase</span>
+                        </div>
+                        <div class="skill-pill">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#F05032" d="M21.4 11.1L12.9 2.6a1.3 1.3 0 0 0-1.8 0L9.3 4.4l2.2 2.2a1.5 1.5 0 0 1 1.9 1.9l2.1 2.1a1.5 1.5 0 1 1-.9.9l-2-2v5.2a1.5 1.5 0 1 1-1.2 0V9.4a1.5 1.5 0 0 1-.8-2L8.4 5.2 2.6 11a1.3 1.3 0 0 0 0 1.8l8.5 8.5a1.3 1.3 0 0 0 1.8 0l8.5-8.5a1.3 1.3 0 0 0 0-1.7z"/></svg>
+                            <span>Git</span>
+                        </div>
+                        <div class="skill-pill">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.2-3.4-1.2-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 3 .8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.7.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>
+                            <span>GitHub</span>
+                        </div>
+                        <div class="skill-pill">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#22D3EE" d="M12 4a8 8 0 0 1 7.4 5h2l-3.1 3.6L15 9h2.2A5.8 5.8 0 0 0 6.8 9.2L5 8.1A8 8 0 0 1 12 4zm0 16a8 8 0 0 1-7.4-5h-2l3.1-3.6L9 15H6.8a5.8 5.8 0 0 0 10.4-.2l1.8 1.1A8 8 0 0 1 12 20z"/></svg>
+                            <span>CI/CD</span>
                         </div>
                     </div>
                 </div>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <!-- Projects Section -->
-        <section id="projects" class="projects section">
-            <div class="container">
-                <div class="section-header fade-in-up">
-                    <h2>Featured <span>Projects</span></h2>
-                    <p>Beberapa karya terbaik yang pernah saya bangun.</p>
-                </div>
+    <!-- Projects Section -->
+    <section id="projects" class="projects section">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <h2>Featured <span>Projects</span></h2>
+                <p>Beberapa karya terbaik yang pernah saya bangun.</p>
+            </div>
 
-                <div class="project-grid">
-                    <!-- Project KhiBOT -->
-                    <div class="project-card fade-in-up">
-                        <div class="project-image">
+            <div class="project-grid">
+                <!-- Project KhiBOT -->
+                <div class="project-card fade-in-up">
+                    <div class="project-image">
+                        <a href="https://www.solikhin.me/login" target="_blank" rel="noopener noreferrer"
+                            class="project-image-link" aria-label="Buka Live Demo KhiBOT">
                             <div class="project-slider">
                                 <img src="assets/images/Khibot.png"
                                     alt="KhiBOT — Fullstack RAG AI Platform & Embedded Script System 1">
@@ -253,207 +322,251 @@ Saya berkomitmen untuk terus belajar, beradaptasi, dan berkontribusi dalam tim.
                                 <img src="assets/images/khibot4.png"
                                     alt="KhiBOT — Fullstack RAG AI Platform & Embedded Script System 4">
                             </div>
-                            <div class="project-overlay">
-                                <a href="https://www.solikhin.me/login" target="_blank" rel="noopener noreferrer"
-                                    class="project-link" aria-label="View Project"><i
-                                        class="ri-external-link-line"></i></a>
-                            </div>
+                        </a>
+                    </div>
+                    <div class="project-info">
+                        <h3><a href="https://www.solikhin.me/login" target="_blank" rel="noopener noreferrer">KhiBOT
+                                — Fullstack RAG AI Platform & Embedded Script System</a></h3>
+                        <p>Sistem AI cerdas bertarsitektur Fullstack dengan teknologi Retrieval-Augmented Generation
+                            (RAG). Dibangun menggunakan Next.js App Router dan Prisma ORM untuk menangani
+                            autentikasi Supabase, isolasi multi-tenant widget, pembatasan keamanan whitelist domain,
+                            serta visualisasi statistik interaktif berbasis Recharts dan animasi Lottie 3D.</p>
+                        <div class="project-tech">
+                            <span>Next.js 16</span>
+                            <span>TypeScript</span>
+                            <span>Tailwind CSS</span>
+                            <span>Prisma ORM</span>
+                            <span>Supabase Auth</span>
+                            <span>Vercel</span>
+                            <span>PostgreSQL</span>
                         </div>
-                        <div class="project-info">
-                            <h3><a href="https://www.solikhin.me/login" target="_blank" rel="noopener noreferrer">KhiBOT
-                                    — Fullstack RAG AI Platform & Embedded Script System</a></h3>
-                            <p>Sistem AI cerdas bertarsitektur Fullstack dengan teknologi Retrieval-Augmented Generation
-                                (RAG). Dibangun menggunakan Next.js App Router dan Prisma ORM untuk menangani
-                                autentikasi Supabase, isolasi multi-tenant widget, pembatasan keamanan whitelist domain,
-                                serta visualisasi statistik interaktif berbasis Recharts dan animasi Lottie 3D.</p>
-                            <div class="project-tech">
-                                <span>Next.js 16</span>
-                                <span>TypeScript</span>
-                                <span>Tailwind CSS</span>
-                                <span>Prisma ORM</span>
-                                <span>Supabase Auth</span>
-                                <span>Vercel</span>
-                                <span>PostgreSQL</span>
-                            </div>
+                        <div class="project-actions">
+                            <a href="https://www.solikhin.me/login" target="_blank" rel="noopener noreferrer"
+                                class="btn-project btn-live-demo">
+                                Live Demo <i class="ri-external-link-line"></i>
+                            </a>
                         </div>
                     </div>
+                </div>
 
-                    <!-- Project Simhaq -->
-                    <div class="project-card fade-in-up">
-                        <div class="project-image">
-                            <img src="assets/images/simhaq.png" alt="Techtalk">
-                            <div class="project-overlay">
-                                <a href="#" class="project-link" aria-label="View Project"><i
-                                        class="ri-external-link-line"></i></a>
-                            </div>
+                <!-- Project Stock Opname -->
+                <div class="project-card fade-in-up delay-1" data-preview-card>
+                    <div class="project-image">
+                        <img src="assets/images/stock-opname.jpg" alt="Stock Opname — Warehouse Management System">
+                    </div>
+                    <div class="project-info">
+                        <h3>Stock Opname</h3>
+                        <p>Mengembangkan aplikasi web manajemen inventaris gudang (bahan baku, peralatan, kemasan,
+                            barang jadi) untuk pencatatan, pemantauan, pemrosesan transaksi, dan pelaporan secara
+                            terpusat.</p>
+                        <div class="project-tech">
+                            <span>Angular</span>
+                            <span>Bootstrap</span>
+                            <span>Node.js</span>
+                            <span>Express.js</span>
                         </div>
-                        <div class="project-info">
-                            <h3>SIMHAQ (Sistem Monitoring Hafalan Al-Qur'an)</h3>
-                            <p>Sistem informasi berbasis web untuk memantau perkembangan hafalan Al-Qur'an. Dilengkapi
-                                dengan fitur unggulan manajemen materi pembelajaran interaktif menggunakan pendekatan
-                                gaya
-                                belajar VARK (Visual, Auditory, Read/Write, Kinesthetic) dan dashboard monitoring
-                                progres
-                                hafalan secara real-time serta Implementasi Teknologi PWA (Progressive Web App).</p>
-                            <div class="project-tech">
-                                <span>Angular</span>
-                                <span>Bootstrap</span>
-                                <span>Express</span>
-                                <span>Node.js</span>
-                                <span>MySQL</span>
-                            </div>
+                        <div class="project-actions">
+                            <button type="button" class="btn-project btn-preview preview-trigger">
+                                Lihat Preview <i class="ri-image-line"></i>
+                            </button>
                         </div>
                     </div>
+                </div>
 
-                    <!-- Project 1 -->
-                    <div class="project-card fade-in-up">
-                        <div class="project-image">
-                            <img src="assets/images/hrclub.png" alt="HR Club Pasuruan">
-                            <div class="project-overlay">
-                                <a href="https://hrclubpasuruan.com/landing?returnUrl=%2F" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View Project"><i
-                                        class="ri-external-link-line"></i></a>
-                            </div>
+                <!-- Project Simhaq -->
+                <div class="project-card fade-in-up" data-preview-card>
+                    <div class="project-image">
+                        <img src="assets/images/simhaq.png" alt="SIMHAQ (Sistem Monitoring Hafalan Al-Qur'an)">
+                    </div>
+                    <div class="project-info">
+                        <h3>SIMHAQ (Sistem Monitoring Hafalan Al-Qur'an)</h3>
+                        <p>Sistem informasi berbasis web untuk memantau perkembangan hafalan Al-Qur'an. Dilengkapi
+                            dengan fitur unggulan manajemen materi pembelajaran interaktif menggunakan pendekatan
+                            gaya
+                            belajar VARK (Visual, Auditory, Read/Write, Kinesthetic) dan dashboard monitoring
+                            progres
+                            hafalan secara real-time serta Implementasi Teknologi PWA (Progressive Web App).</p>
+                        <div class="project-tech">
+                            <span>Angular</span>
+                            <span>Bootstrap</span>
+                            <span>Express</span>
+                            <span>Node.js</span>
+                            <span>MySQL</span>
                         </div>
-                        <div class="project-info">
-                            <h3><a href="https://hrclubpasuruan.com/landing?returnUrl=%2F" target="_blank" rel="noopener noreferrer">HR Club Pasuruan</a></h3>
-                            <p>Landing page dan sistem manajemen SDM komunitas HRD di Pasuruan. Memiliki fitur
-                                pengelolaan
-                                data personel, administrasi perusahaan, dan sistem iuran.</p>
-                            <div class="project-tech">
-                                <span>Angular</span>
-                                <span>Bootstrap</span>
-                                <span>Express</span>
-                                <span>Node.js</span>
-                                <span>MySQL</span>
-                            </div>
+                        <div class="project-actions">
+                            <button type="button" class="btn-project btn-preview preview-trigger">
+                                Lihat Preview <i class="ri-image-line"></i>
+                            </button>
                         </div>
                     </div>
-                    
+                </div>
 
-                    <!-- Project Srigonco AI -->
-                    <div class="project-card fade-in-up delay-1">
-                        <div class="project-image">
+                <!-- Project 1 -->
+                <div class="project-card fade-in-up">
+                    <div class="project-image">
+                        <a href="https://hrclubpasuruan.com/landing?returnUrl=%2F" target="_blank"
+                            rel="noopener noreferrer" class="project-image-link" aria-label="Buka Live Demo HR Club Pasuruan">
+                            <div class="project-slider-2">
+                                <img src="assets/images/hrclub.png" alt="HR Club Pasuruan 1">
+                                <img src="assets/images/hrclub2.jpg" alt="HR Club Pasuruan 2">
+                            </div>
+                        </a>
+                    </div>
+                    <div class="project-info">
+                        <h3><a href="https://hrclubpasuruan.com/landing?returnUrl=%2F" target="_blank"
+                                rel="noopener noreferrer">HR Club Pasuruan</a></h3>
+                        <p>Landing page dan sistem manajemen SDM komunitas HRD di Pasuruan. Memiliki fitur
+                            pengelolaan
+                            data personel, administrasi perusahaan, dan sistem iuran.</p>
+                        <div class="project-tech">
+                            <span>Angular</span>
+                            <span>Bootstrap</span>
+                            <span>Express</span>
+                            <span>Node.js</span>
+                            <span>MySQL</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://hrclubpasuruan.com/landing?returnUrl=%2F" target="_blank"
+                                rel="noopener noreferrer" class="btn-project btn-live-demo">
+                                Live Demo <i class="ri-external-link-line"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Project Srigonco AI -->
+                <div class="project-card fade-in-up delay-1">
+                    <div class="project-image">
+                        <a href="https://srigonco-chatbot-two.vercel.app/" target="_blank" rel="noopener noreferrer"
+                            class="project-image-link" aria-label="Buka Live Demo Srigonco AI Chatbot">
                             <img src="assets/images/srigonco.png" alt="Srigonco AI Chatbot">
-                            <div class="project-overlay">
-                                <a href="https://srigonco-chatbot-two.vercel.app/" target="_blank"
-                                    rel="noopener noreferrer" class="project-link" aria-label="View Project"><i
-                                        class="ri-external-link-line"></i></a>
-                            </div>
+                        </a>
+                    </div>
+                    <div class="project-info">
+                        <h3><a href="https://srigonco-chatbot-two.vercel.app/" target="_blank"
+                                rel="noopener noreferrer">Srigonco AI Chatbot</a></h3>
+                        <p>Asisten cerdas berbasis AI untuk Desa Srigonco yang siap melayani 24/7. Menyediakan
+                            informasi pemerintahan, pelayanan publik, dan potensi desa secara cepat dan mudah
+                            melalui chatbot interaktif.</p>
+                        <div class="project-tech">
+                            <span>Next.js 16</span>
+                            <span>TypeScript</span>
+                            <span>Tailwind CSS</span>
+                            <span>Prisma ORM</span>
+                            <span>Supabase Auth</span>
+                            <span>PostgreSQL</span>
+                            <span>Vercel</span>
                         </div>
-                        <div class="project-info">
-                            <h3><a href="https://srigonco-chatbot-two.vercel.app/" target="_blank"
-                                    rel="noopener noreferrer">Srigonco AI Chatbot</a></h3>
-                            <p>Asisten cerdas berbasis AI untuk Desa Srigonco yang siap melayani 24/7. Menyediakan
-                                informasi pemerintahan, pelayanan publik, dan potensi desa secara cepat dan mudah
-                                melalui chatbot interaktif.</p>
-                            <div class="project-tech">
-                              <span>Next.js 16</span>
-                                <span>TypeScript</span>
-                                <span>Tailwind CSS</span>
-                                <span>Prisma ORM</span>
-                                <span>Supabase Auth</span>
-                                <span>PostgreSQL</span>
-                                <span>Vercel</span>
-                            </div>
+                        <div class="project-actions">
+                            <a href="https://srigonco-chatbot-two.vercel.app/" target="_blank"
+                                rel="noopener noreferrer" class="btn-project btn-live-demo">
+                                Live Demo <i class="ri-external-link-line"></i>
+                            </a>
                         </div>
                     </div>
+                </div>
 
-                    <!-- Project 2 -->
-                    <div class="project-card fade-in-up delay-1">
-                        <div class="project-image">
-                            <img src="assets/images/PPID.jpeg" alt="PPID Polinema">
-                            <div class="project-overlay">
-                                <a href="#" class="project-link" aria-label="View Project"><i
-                                        class="ri-external-link-line"></i></a>
-                            </div>
+                <!-- Project 2 -->
+                <div class="project-card fade-in-up delay-1" data-preview-card>
+                    <div class="project-image">
+                        <img src="assets/images/PPID.jpeg" alt="PPID Polinema">
+                    </div>
+                    <div class="project-info">
+                        <h3>PPID Polinema</h3>
+                        <p>Website Admin PPID (Pejabat Pengelola Informasi dan Dokumentasi). Mendukung CRUD lengkap,
+                            RESTful API integration, dan manajemen konten (Project Magang - UPA TIK).</p>
+                        <div class="project-tech">
+                            <span>Laravel</span>
+                            <span>Bootstrap</span>
+                            <span>MySQL</span>
                         </div>
-                        <div class="project-info">
-                            <h3>PPID Polinema</h3>
-                            <p>Website Admin PPID (Pejabat Pengelola Informasi dan Dokumentasi). Mendukung CRUD lengkap,
-                                RESTful API integration, dan manajemen konten (Project Magang - UPA TIK).</p>
-                            <div class="project-tech">
-                                <span>Laravel</span>
-                                <span>Bootstrap</span>
-                                <span>MySQL</span>
-                            </div>
+                        <div class="project-actions">
+                            <button type="button" class="btn-project btn-preview preview-trigger">
+                                Lihat Preview <i class="ri-image-line"></i>
+                            </button>
                         </div>
                     </div>
+                </div>
 
-                    <!-- Project 3 -->
-                    <div class="project-card fade-in-up delay-2">
-                        <div class="project-image">
-                            <img src="assets/images/survey.png" alt="Survey Kepuasan">
-                            <div class="project-overlay">
-                                <a href="#" class="project-link" aria-label="View Project"><i
-                                        class="ri-external-link-line"></i></a>
-                            </div>
+                <!-- Project 3 -->
+                <div class="project-card fade-in-up delay-2" data-preview-card>
+                    <div class="project-image">
+                        <img src="assets/images/survey.png" alt="Survey Kepuasan Pelanggan">
+                    </div>
+                    <div class="project-info">
+                        <h3>Survey Kepuasan Pelanggan</h3>
+                        <p>Sistem informasi survey kepuasan pelanggan Polinema. Mendukung multi-responden (Dosen,
+                            Mahasiswa, Alumni, dll) dengan Admin panel (PBL).</p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>PHP</span>
+                            <span>MySQL</span>
                         </div>
-                        <div class="project-info">
-                            <h3>Survey Kepuasan Pelanggan</h3>
-                            <p>Sistem informasi survey kepuasan pelanggan Polinema. Mendukung multi-responden (Dosen,
-                                Mahasiswa, Alumni, dll) dengan Admin panel (PBL).</p>
-                            <div class="project-tech">
-                                <span>HTML</span>
-                                <span>CSS</span>
-                                <span>JavaScript</span>
-                                <span>PHP</span>
-                                <span>MySQL</span>
-                            </div>
+                        <div class="project-actions">
+                            <button type="button" class="btn-project btn-preview preview-trigger">
+                                Lihat Preview <i class="ri-image-line"></i>
+                            </button>
                         </div>
                     </div>
+                </div>
 
-                    <!-- Project 4 -->
-                    <div class="project-card fade-in-up">
-                        <div class="project-image">
-                            <img src="assets/images/kompen-web.png" alt="Kompen JTI">
-                            <div class="project-overlay">
-                                <a href="#" class="project-link" aria-label="View Project"><i
-                                        class="ri-external-link-line"></i></a>
-                            </div>
+                <!-- Project 4 -->
+                <div class="project-card fade-in-up" data-preview-card>
+                    <div class="project-image">
+                        <img src="assets/images/kompen-web.png" alt="Kompen JTI - Web">
+                    </div>
+                    <div class="project-info">
+                        <h3>Kompen JTI - Web</h3>
+                        <p>Sistem informasi kompensasi Jurusan Teknologi Informasi. Terdapat manajemen pekerjaan,
+                            riwayat kompensasi, dan role-based access (PBL).</p>
+                        <div class="project-tech">
+                            <span>Laravel</span>
+                            <span>Bootstrap</span>
+                            <span>MySQL</span>
                         </div>
-                        <div class="project-info">
-                            <h3>Kompen JTI - Web</h3>
-                            <p>Sistem informasi kompensasi Jurusan Teknologi Informasi. Terdapat manajemen pekerjaan,
-                                riwayat kompensasi, dan role-based access (PBL).</p>
-                            <div class="project-tech">
-                                <span>Laravel</span>
-                                <span>Bootstrap</span>
-                                <span>MySQL</span>
-                            </div>
+                        <div class="project-actions">
+                            <button type="button" class="btn-project btn-preview preview-trigger">
+                                Lihat Preview <i class="ri-image-line"></i>
+                            </button>
                         </div>
                     </div>
+                </div>
 
-                    <!-- Project 5 -->
-                    <div class="project-card fade-in-up delay-1">
-                        <div class="project-image">
-                            <img src="assets/images/ekompen.png" alt="E-Kompen Mobile">
-                            <div class="project-overlay">
-                                <a href="#" class="project-link" aria-label="View Project"><i
-                                        class="ri-external-link-line"></i></a>
-                            </div>
+                <!-- Project 5 -->
+                <div class="project-card fade-in-up delay-1" data-preview-card>
+                    <div class="project-image">
+                        <img src="assets/images/ekompen.png" alt="E-Kompen - Mobile">
+                    </div>
+                    <div class="project-info">
+                        <h3>E-Kompen - Mobile</h3>
+                        <p>Versi mobile dari sistem Kompen JTI. Menghadirkan login multi-role, tracking progress
+                            pekerjaan kompensasi, dan notifikasi real-time (PBL).</p>
+                        <div class="project-tech">
+                            <span>Flutter</span>
+                            <span>Dart</span>
+                            <span>RESTful API</span>
                         </div>
-                        <div class="project-info">
-                            <h3>E-Kompen - Mobile</h3>
-                            <p>Versi mobile dari sistem Kompen JTI. Menghadirkan login multi-role, tracking progress
-                                pekerjaan kompensasi, dan notifikasi real-time (PBL).</p>
-                            <div class="project-tech">
-                                <span>Flutter</span>
-                                <span>Dart</span>
-                                <span>RESTful API</span>
-                            </div>
+                        <div class="project-actions">
+                            <button type="button" class="btn-project btn-preview preview-trigger">
+                                Lihat Preview <i class="ri-image-line"></i>
+                            </button>
                         </div>
                     </div>
                 </div>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <!-- Education Section -->
-        <section id="education" class="education section">
-            <div class="container">
-                <div class="section-header fade-in-up">
-                    <h2>My <span>Education</span></h2>
-                    <p>Latar belakang pendidikan formal saya.</p>
-                </div>
+    <!-- Education Section -->
+    <section id="education" class="education section">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <h2>My <span>Education</span></h2>
+                <p>Latar belakang pendidikan formal saya.</p>
+            </div>
 
                 <div class="timeline">
                     <div class="timeline-item fade-in-up">
@@ -462,8 +575,6 @@ Saya berkomitmen untuk terus belajar, beradaptasi, dan berkontribusi dalam tim.
                             <div class="timeline-date">Lulus 2026</div>
                             <h3>D-IV Sistem Informasi Bisnis</h3>
                             <h4>Politeknik Negeri Malang</h4>
-                            <p>Mendalami rekayasa perangkat lunak, sistem basis data, arsitektur micro-frontend, dan
-                                pengembangan aplikasi berbasis web & mobile.</p>
                         </div>
                     </div>
 
@@ -473,211 +584,233 @@ Saya berkomitmen untuk terus belajar, beradaptasi, dan berkontribusi dalam tim.
                             <div class="timeline-date">Lulus 2022</div>
                             <h3>Matematika dan Ilmu Pengetahuan Alam (MIPA)</h3>
                             <h4>SMAN 1 Jogorogo Ngawi</h4>
-                            <p>Mempelajari dasar-dasar logika matematika dan sains yang memperkuat kemampuan
-                                problem-solving
-                                dalam pemrograman.</p>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Contact Section -->
-        <section id="contact" class="contact section bg-alt">
-            <div class="container">
-                <div class="section-header fade-in-up">
-                    <h2>Get In <span>Touch</span></h2>
-                    <p>Tertarik untuk bekerja sama atau sekadar menyapa? Jangan ragu untuk menghubungi saya!</p>
-                </div>
+    <!-- Contact Section -->
+    <section id="contact" class="contact section bg-alt">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <h2>Get In <span>Touch</span></h2>
+                <p>Tertarik untuk bekerja sama atau sekadar menyapa? Jangan ragu untuk menghubungi saya!</p>
+            </div>
 
-                <div class="contact-wrapper">
-                    <div class="contact-info fade-in-up">
-                        <div class="contact-card">
-                            <div class="icon-box">
-                                <i class="ri-map-pin-line"></i>
-                            </div>
-                            <div>
-                                <h3>Lokasi</h3>
-                                <p>Ngawi, Jawa Timur</p>
-                            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info fade-in-up">
+                    <div class="contact-card">
+                        <div class="icon-box">
+                            <i class="ri-map-pin-line"></i>
                         </div>
-
-                        <a href="mailto:solikhink76@gmail.com" class="contact-card">
-                            <div class="icon-box">
-                                <i class="ri-mail-send-line"></i>
-                            </div>
-                            <div>
-                                <h3>Email</h3>
-                                <p>solikhink76@gmail.com</p>
-                            </div>
-                        </a>
-
-                        <a href="https://wa.me/6285791587968" target="_blank" rel="noopener noreferrer" class="contact-card">
-                            <div class="icon-box">
-                                <i class="ri-whatsapp-line"></i>
-                            </div>
-                            <div>
-                                <h3>WhatsApp</h3>
-                                <p>+62 857-9158-7968</p>
-                            </div>
-                        </a>
+                        <div>
+                            <h3>Lokasi</h3>
+                            <p>Ngawi, Jawa Timur</p>
+                        </div>
                     </div>
 
-                    <form class="contact-form fade-in-up delay-1" id="contactForm"
-                        action="https://formspree.io/f/mgoqebrn" method="POST">
-                        <!-- Anti-Bot Honeypot (Field tersembunyi untuk menangkal spam bot) -->
-                        <div style="display: none !important;" aria-hidden="true">
-                            <label for="_gotcha">Do not fill this field</label>
-                            <input type="text" name="_gotcha" id="_gotcha" tabindex="-1" autocomplete="off">
+                    <a href="mailto:solikhink76@gmail.com" class="contact-card">
+                        <div class="icon-box">
+                            <i class="ri-mail-send-line"></i>
                         </div>
-                        <div class="form-group">
-                            <input type="text" id="name" name="name" placeholder="Nama Anda" required maxlength="100" autocomplete="name">
+                        <div>
+                            <h3>Email</h3>
+                            <p>solikhink76@gmail.com</p>
                         </div>
-                        <div class="form-group">
-                            <input type="email" id="email" name="email" placeholder="Email Anda" required maxlength="100" autocomplete="email">
-                        </div>
-                        <div class="form-group">
-                            <textarea id="message" name="message" rows="5" placeholder="Pesan Anda" required maxlength="2000"></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary btn-block" id="form-submit">Kirim Pesan <i
-                                class="ri-send-plane-fill"></i></button>
-                        <div id="form-status" class="form-status"></div>
-                    </form>
-                </div>
-            </div>
-        </section>
+                    </a>
 
-        <!-- Footer -->
-        <footer class="footer">
-            <div class="container">
-                <div class="footer-content">
-                    <div class="footer-logo">Solikhin<span>.</span></div>
-                    <div class="footer-socials">
-                        <a href="https://github.com/solikhin0433" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i
-                                class="ri-github-fill"></i></a>
-                        <a href="https://www.linkedin.com/in/solikhinkhin/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i
-                                class="ri-linkedin-fill"></i></a>
-                        <a href="https://wa.me/6285791587968" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i
-                                class="ri-whatsapp-fill"></i></a>
-                        <a href="mailto:solikhink76@gmail.com" aria-label="Email"><i class="ri-mail-fill"></i></a>
+                    <a href="https://wa.me/6285791587968" target="_blank" rel="noopener noreferrer"
+                        class="contact-card">
+                        <div class="icon-box">
+                            <i class="ri-whatsapp-line"></i>
+                        </div>
+                        <div>
+                            <h3>WhatsApp</h3>
+                            <p>+62 857-9158-7968</p>
+                        </div>
+                    </a>
+                </div>
+
+                <form class="contact-form fade-in-up delay-1" id="contactForm" action="https://formspree.io/f/mgoqebrn"
+                    method="POST">
+                    <!-- Anti-Bot Honeypot (Field tersembunyi untuk menangkal spam bot) -->
+                    <div style="display: none !important;" aria-hidden="true">
+                        <label for="_gotcha">Do not fill this field</label>
+                        <input type="text" name="_gotcha" id="_gotcha" tabindex="-1" autocomplete="off">
                     </div>
-                </div>
-                <div class="footer-bottom">
-                    <p>&copy; <span id="year"></span> Solikhin. All rights reserved.</p>
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Nama Anda" required maxlength="100"
+                            autocomplete="name">
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Email Anda" required maxlength="100"
+                            autocomplete="email">
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="5" placeholder="Pesan Anda" required
+                            maxlength="2000"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block" id="form-submit">Kirim Pesan <i
+                            class="ri-send-plane-fill"></i></button>
+                    <div id="form-status" class="form-status"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">Solikhin<span>.</span></div>
+                <div class="footer-socials">
+                    <a href="https://github.com/solikhin0433" target="_blank" rel="noopener noreferrer"
+                        aria-label="GitHub"><i class="ri-github-fill"></i></a>
+                    <a href="https://www.linkedin.com/in/solikhinkhin/" target="_blank" rel="noopener noreferrer"
+                        aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a>
+                    <a href="https://wa.me/6285791587968" target="_blank" rel="noopener noreferrer"
+                        aria-label="WhatsApp"><i class="ri-whatsapp-fill"></i></a>
+                    <a href="mailto:solikhink76@gmail.com" aria-label="Email"><i class="ri-mail-fill"></i></a>
                 </div>
             </div>
-        </footer>
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> Solikhin. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
 
-        <!-- Script with Subresource Integrity (SRI) -->
-        <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"
-            integrity="sha384-NMn9+T8zIKnDUstqb5le7vdLNSyAgSU9DtEPT/b7ks9NJQpPk4Dc9b1tI8oyzimc"
-            crossorigin="anonymous"></script>
-        <script src="script.js"></script>
-        <script>
-            // Inline AJAX Form Submission with Security & Anti-Spam protection
-            document.addEventListener('DOMContentLoaded', () => {
-                const form = document.getElementById('contactForm');
-                const submitBtn = document.getElementById('form-submit');
-                const status = document.getElementById('form-status');
+    <!-- Iframe-style Image Preview Modal -->
+    <div class="preview-modal" id="projectPreviewModal" aria-hidden="true" role="dialog" aria-modal="true"
+        aria-labelledby="previewModalTitle">
+        <div class="preview-window">
+            <div class="preview-window-bar">
+                <div class="preview-window-dots" aria-hidden="true">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <div class="preview-window-title" id="previewModalTitle">Project Preview</div>
+                <button type="button" class="preview-close" id="previewModalClose" aria-label="Tutup preview">
+                    <i class="ri-close-line"></i>
+                </button>
+            </div>
+            <div class="preview-frame-body">
+                <img src="" alt="" id="previewModalImg">
+            </div>
+        </div>
+    </div>
 
-                if (form) {
-                    form.addEventListener('submit', async (e) => {
-                        e.preventDefault();
+    <!-- Script with Subresource Integrity (SRI) -->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"
+        integrity="sha384-NMn9+T8zIKnDUstqb5le7vdLNSyAgSU9DtEPT/b7ks9NJQpPk4Dc9b1tI8oyzimc"
+        crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+    <script>
+        // Inline AJAX Form Submission with Security & Anti-Spam protection
+        document.addEventListener('DOMContentLoaded', () => {
+            const form = document.getElementById('contactForm');
+            const submitBtn = document.getElementById('form-submit');
+            const status = document.getElementById('form-status');
 
-                        // 1. Client-side Rate Limiting (Cooldown 30 detik untuk mencegah flooding / DDoS spam)
-                        const lastSubmitTime = localStorage.getItem('last_form_submission');
-                        const now = Date.now();
-                        if (lastSubmitTime && (now - parseInt(lastSubmitTime, 10)) < 30000) {
-                            const remainingSeconds = Math.ceil((30000 - (now - parseInt(lastSubmitTime, 10))) / 1000);
-                            status.textContent = `Mohon tunggu ${remainingSeconds} detik sebelum mengirim pesan lagi untuk mencegah spam.`;
-                            status.className = 'form-status error';
-                            status.style.display = 'block';
-                            return;
-                        }
+            if (form) {
+                form.addEventListener('submit', async (e) => {
+                    e.preventDefault();
 
-                        submitBtn.disabled = true;
-                        const originalBtnText = submitBtn.innerHTML;
-                        submitBtn.innerHTML = 'Mengirim... <i class="ri-loader-4-line ri-spin"></i>';
+                    // 1. Client-side Rate Limiting (Cooldown 30 detik untuk mencegah flooding / DDoS spam)
+                    const lastSubmitTime = localStorage.getItem('last_form_submission');
+                    const now = Date.now();
+                    if (lastSubmitTime && (now - parseInt(lastSubmitTime, 10)) < 30000) {
+                        const remainingSeconds = Math.ceil((30000 - (now - parseInt(lastSubmitTime, 10))) / 1000);
+                        status.textContent = `Mohon tunggu ${remainingSeconds} detik sebelum mengirim pesan lagi untuk mencegah spam.`;
+                        status.className = 'form-status error';
+                        status.style.display = 'block';
+                        return;
+                    }
 
-                        status.className = 'form-status';
-                        status.style.display = 'none';
+                    submitBtn.disabled = true;
+                    const originalBtnText = submitBtn.innerHTML;
+                    submitBtn.innerHTML = 'Mengirim... <i class="ri-loader-4-line ri-spin"></i>';
 
-                        const formData = new FormData(form);
+                    status.className = 'form-status';
+                    status.style.display = 'none';
 
-                        // 2. Honeypot check: Jika kolom tersembunyi terisi, dipastikan itu adalah bot otomatis
-                        const gotcha = formData.get('_gotcha');
-                        if (gotcha) {
-                            // Drop bot submission secara senyap tanpa memakan kuota Formspree
+                    const formData = new FormData(form);
+
+                    // 2. Honeypot check: Jika kolom tersembunyi terisi, dipastikan itu adalah bot otomatis
+                    const gotcha = formData.get('_gotcha');
+                    if (gotcha) {
+                        // Drop bot submission secara senyap tanpa memakan kuota Formspree
+                        status.textContent = 'Terima kasih! Pesan Anda telah berhasil terkirim. Saya akan segera menghubungi Anda.';
+                        status.className = 'form-status success';
+                        status.style.display = 'block';
+                        form.reset();
+                        submitBtn.disabled = false;
+                        submitBtn.innerHTML = originalBtnText;
+                        return;
+                    }
+
+                    // 3. Validasi & sanitasi input
+                    const name = (formData.get('name') || '').toString().trim();
+                    const email = (formData.get('email') || '').toString().trim();
+                    const message = (formData.get('message') || '').toString().trim();
+
+                    if (!name || !email || !message) {
+                        status.textContent = 'Semua kolom wajib diisi dengan benar.';
+                        status.className = 'form-status error';
+                        status.style.display = 'block';
+                        submitBtn.disabled = false;
+                        submitBtn.innerHTML = originalBtnText;
+                        return;
+                    }
+
+                    if (name.length > 100 || email.length > 100 || message.length > 2000) {
+                        status.textContent = 'Panjang input melebihi batas wajar yang diperbolehkan.';
+                        status.className = 'form-status error';
+                        status.style.display = 'block';
+                        submitBtn.disabled = false;
+                        submitBtn.innerHTML = originalBtnText;
+                        return;
+                    }
+
+                    try {
+                        const response = await fetch(form.action, {
+                            method: form.method,
+                            body: formData,
+                            headers: {
+                                'Accept': 'application/json'
+                            }
+                        });
+
+                        if (response.ok) {
+                            localStorage.setItem('last_form_submission', Date.now().toString());
                             status.textContent = 'Terima kasih! Pesan Anda telah berhasil terkirim. Saya akan segera menghubungi Anda.';
                             status.className = 'form-status success';
                             status.style.display = 'block';
                             form.reset();
-                            submitBtn.disabled = false;
-                            submitBtn.innerHTML = originalBtnText;
-                            return;
-                        }
-
-                        // 3. Validasi & sanitasi input
-                        const name = (formData.get('name') || '').toString().trim();
-                        const email = (formData.get('email') || '').toString().trim();
-                        const message = (formData.get('message') || '').toString().trim();
-
-                        if (!name || !email || !message) {
-                            status.textContent = 'Semua kolom wajib diisi dengan benar.';
-                            status.className = 'form-status error';
-                            status.style.display = 'block';
-                            submitBtn.disabled = false;
-                            submitBtn.innerHTML = originalBtnText;
-                            return;
-                        }
-
-                        if (name.length > 100 || email.length > 100 || message.length > 2000) {
-                            status.textContent = 'Panjang input melebihi batas wajar yang diperbolehkan.';
-                            status.className = 'form-status error';
-                            status.style.display = 'block';
-                            submitBtn.disabled = false;
-                            submitBtn.innerHTML = originalBtnText;
-                            return;
-                        }
-
-                        try {
-                            const response = await fetch(form.action, {
-                                method: form.method,
-                                body: formData,
-                                headers: {
-                                    'Accept': 'application/json'
-                                }
-                            });
-
-                            if (response.ok) {
-                                localStorage.setItem('last_form_submission', Date.now().toString());
-                                status.textContent = 'Terima kasih! Pesan Anda telah berhasil terkirim. Saya akan segera menghubungi Anda.';
-                                status.className = 'form-status success';
-                                status.style.display = 'block';
-                                form.reset();
+                        } else {
+                            const responseData = await response.json();
+                            if (responseData && responseData.errors) {
+                                status.textContent = responseData.errors.map(err => err.message).join(", ");
                             } else {
-                                const responseData = await response.json();
-                                if (responseData && responseData.errors) {
-                                    status.textContent = responseData.errors.map(err => err.message).join(", ");
-                                } else {
-                                    status.textContent = 'Oops! Terjadi masalah saat mengirim pesan Anda. Silakan coba lagi.';
-                                }
-                                status.className = 'form-status error';
-                                status.style.display = 'block';
+                                status.textContent = 'Oops! Terjadi masalah saat mengirim pesan Anda. Silakan coba lagi.';
                             }
-                        } catch (error) {
-                            status.textContent = 'Oops! Terjadi kesalahan koneksi. Silakan periksa koneksi Anda.';
                             status.className = 'form-status error';
                             status.style.display = 'block';
-                        } finally {
-                            submitBtn.disabled = false;
-                            submitBtn.innerHTML = originalBtnText;
                         }
-                    });
-                }
-            });
-        </script>
-        <script src="https://www.solikhin.me/embed.js" data-api-key="5832e4a3-deb6-46ca-8fa8-ac3b2a866117"></script>
+                    } catch (error) {
+                        status.textContent = 'Oops! Terjadi kesalahan koneksi. Silakan periksa koneksi Anda.';
+                        status.className = 'form-status error';
+                        status.style.display = 'block';
+                    } finally {
+                        submitBtn.disabled = false;
+                        submitBtn.innerHTML = originalBtnText;
+                    }
+                });
+            }
+        });
+    </script>
+    <script src="https://www.solikhin.me/embed.js" data-api-key="5832e4a3-deb6-46ca-8fa8-ac3b2a866117"></script>
 </body>
 
 </html>

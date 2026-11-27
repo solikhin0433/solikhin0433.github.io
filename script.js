@@ -100,7 +100,7 @@ document.addEventListener('DOMContentLoaded', () => {
     /* ==========================================================================
        Typing Animation (Typed.js)
        ========================================================================== */
-    if (document.querySelector('.role-typing')) {
+     if (document.querySelector('.role-typing')) {
         new Typed('.role-typing', {
             strings: [
                 'Full-Stack Developer',
@@ -213,10 +213,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
         // 1. Hitung total proyek secara dinamis dari DOM #projects .project-card
         const projectCards = document.querySelectorAll('#projects .project-card');
-        const totalProjects = projectCards.length > 0 ? projectCards.length : 7;
+        const totalProjects = projectCards.length > 0 ? projectCards.length : 9;
 
-        // 2. Hitung tahun pengalaman secara dinamis dengan mengalkulasi durasi di #experience .timeline-date
-        const totalExperience = calculateExperienceYears();
+        // 2. Jumlah internship statis (2 dari DOM experience)
+        const internshipItems = document.querySelectorAll('#experience .timeline-item');
+        const totalInternships = internshipItems.length > 0 ? internshipItems.length : 2;
 
         const statsSection = document.querySelector('.about-stats');
         if (!statsSection) return;
@@ -226,8 +227,8 @@ document.addEventListener('DOMContentLoaded', () => {
             entries.forEach(entry => {
                 if (entry.isIntersecting && !animated) {
                     animated = true;
-                    if (statProjects) animateCounter(statProjects, totalProjects, '+');
-                    if (statExperience) animateCounter(statExperience, totalExperience, '+');
+                    if (statProjects) animateCounter(statProjects, totalProjects, '');
+                    if (statExperience) animateCounter(statExperience, totalInternships, '');
                 }
             });
         }, { threshold: 0.3 });
@@ -255,4 +256,76 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     initDynamicStats();
+
+    /* ==========================================================================
+       Skills Dual-Row Infinite Marquee
+       ========================================================================== */
+    document.querySelectorAll('.skills-marquee .marquee-track').forEach(track => {
+        const group = track.querySelector('.marquee-group');
+        if (group && track.children.length === 1) {
+            const clone = group.cloneNode(true);
+            clone.setAttribute('aria-hidden', 'true');
+            track.appendChild(clone);
+        }
+    });
+
+    /* ==========================================================================
+       Iframe-Style Project Image Preview Modal (for projects without Live Demo)
+       ========================================================================== */
+    const previewModal = document.getElementById('projectPreviewModal');
+    const previewModalImg = document.getElementById('previewModalImg');
+    const previewModalTitle = document.getElementById('previewModalTitle');
+    const previewModalClose = document.getElementById('previewModalClose');
+
+    function openPreviewModal(card) {
+        if (!previewModal || !card) return;
+        const img = card.querySelector('.project-image img');
+        const heading = card.querySelector('.project-info h3');
+        if (!img) return;
+
+        previewModalImg.src = img.getAttribute('src') || '';
+        previewModalImg.alt = img.getAttribute('alt') || (heading ? heading.textContent.trim() : 'Preview');
+        previewModalTitle.textContent = heading ? heading.textContent.trim() : 'Project Preview';
+
+        previewModal.classList.add('active');
+        previewModal.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+    }
+
+    function closePreviewModal() {
+        if (!previewModal || !previewModal.classList.contains('active')) return;
+        previewModal.classList.remove('active');
+        previewModal.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+    }
+
+    document.querySelectorAll('.project-card[data-preview-card]').forEach(card => {
+        const imageWrap = card.querySelector('.project-image');
+        const triggers = card.querySelectorAll('.preview-trigger');
+
+        if (imageWrap) {
+            imageWrap.addEventListener('click', (e) => {
+                if (e.target.closest('.preview-trigger')) return;
+                openPreviewModal(card);
+            });
+        }
+
+        triggers.forEach(btn => {
+            btn.addEventListener('click', () => openPreviewModal(card));
+        });
+    });
+
+    if (previewModalClose) {
+        previewModalClose.addEventListener('click', closePreviewModal);
+    }
+
+    if (previewModal) {
+        previewModal.addEventListener('click', (e) => {
+            if (e.target === previewModal) closePreviewModal();
+        });
+    }
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closePreviewModal();
+    });
 });
