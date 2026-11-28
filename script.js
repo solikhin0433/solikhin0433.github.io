@@ -16,10 +16,10 @@ document.addEventListener('DOMContentLoaded', () => {
         html.setAttribute('data-theme', savedTheme);
         updateThemeIcon(savedTheme);
     } else {
-        // Default to dark as requested in prompt
-        html.setAttribute('data-theme', 'dark');
-        updateThemeIcon('dark');
-        localStorage.setItem('theme', 'dark');
+        // Default to light
+        html.setAttribute('data-theme', 'light');
+        updateThemeIcon('light');
+        localStorage.setItem('theme', 'light');
     }
 
     themeToggleBtn.addEventListener('click', () => {
